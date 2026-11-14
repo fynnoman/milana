@@ -38,6 +38,7 @@ export default function ImpressumPage() {
             <div>
               <div className="eyebrow !text-navy/60 mb-3">Kontakt</div>
               <p>E-Mail: <a className="text-petrol hover:text-navy transition-colors" href={SITE.contact.emailHref}>{SITE.contact.email}</a></p>
+              <p>Telefon: <a className="text-petrol hover:text-navy transition-colors" href={SITE.contact.phoneHref}>{SITE.contact.phone}</a></p>
             </div>
 
             <div>

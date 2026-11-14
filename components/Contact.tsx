@@ -70,6 +70,7 @@ export default function Contact() {
           <Reveal className="lg:col-span-6">
             <div className="space-y-10">
               <ContactRow label="E-Mail" value={SITE.contact.email} href={SITE.contact.emailHref} />
+              <ContactRow label="Telefon" value={SITE.contact.phone} href={SITE.contact.phoneHref} />
               <ContactRow label="Anfragen" value="Schreiben Sie mir kurz per E-Mail. Ich melde mich zeitnah zurück." />
             </div>
 

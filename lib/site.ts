@@ -12,6 +12,8 @@ export const SITE = {
   contact: {
     email: "info@mb-zahnabrechnung.de",
     emailHref: "mailto:info@mb-zahnabrechnung.de",
+    phone: "+49 153 10299142",
+    phoneHref: "tel:+4915310299142",
   },
   address: {
     streetAddress: "Etzelbachstr. 11",
