@@ -27,10 +27,6 @@ export default function DatenschutzPage() {
             <div>
               <div className="eyebrow !text-navy/60 mb-3">Verantwortliche Stelle</div>
               <p>{SITE.legalName}</p>
-              <p>{SITE.address.streetAddress}</p>
-              <p>
-                {SITE.address.postalCode} {SITE.address.addressLocality}
-              </p>
               <p>E-Mail: <a className="text-petrol hover:text-navy transition-colors" href={SITE.contact.emailHref}>{SITE.contact.email}</a></p>
             </div>
             <p>

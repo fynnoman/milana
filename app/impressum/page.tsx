@@ -28,10 +28,6 @@ export default function ImpressumPage() {
             <div>
               <div className="eyebrow !text-navy/60 mb-3">Angaben nach § 5 TMG</div>
               <p className="text-navy font-medium">{SITE.legalName}</p>
-              <p>{SITE.address.streetAddress}</p>
-              <p>
-                {SITE.address.postalCode} {SITE.address.addressLocality}
-              </p>
               <p>Deutschland</p>
             </div>
 
@@ -44,7 +40,6 @@ export default function ImpressumPage() {
             <div>
               <div className="eyebrow !text-navy/60 mb-3">Verantwortlich für den Inhalt</div>
               <p>{SITE.owner.name}</p>
-              <p>Anschrift wie oben.</p>
             </div>
 
             <div className="text-navy/60 text-[13px] space-y-3">
